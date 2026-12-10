@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911吃瓜al短剧魔改av_短剧内容观察_网络短剧行业动态</title>
+<meta name="description" content="911吃瓜al短剧魔改av栏目聚焦网络短剧内容观察与行业动态，梳理短剧创作生态、平台规范、观众反馈与内容合规要点，提供理性、客观的内容解读。">
+<meta name="keywords" content="911吃瓜al短剧魔改av,短剧,内容观察,网络短剧,行业动态">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-deep:#1f3f96;
+  --brand-soft:#e8eefc;
+  --accent:#e0603f;
+  --ink:#1b2233;
+  --ink-2:#4a5568;
+  --line:#dfe4ee;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,63,150,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #9db6f5;outline-offset:2px;}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+.skip{position:absolute;left:-999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{padding:8px 12px;border-radius:8px;color:var(--ink-2);font-size:.95rem;font-weight:500;}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.menu-btn{display:none;background:var(--brand);color:#fff;border:none;border-radius:8px;padding:8px 14px;font-size:.95rem;cursor:pointer;}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#1f3f96 0%,#2f5fd0 55%,#4f7ee6 100%);color:#fff;padding:64px 0 72px;position:relative;overflow:hidden;}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.08);}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.35;margin:0 0 16px;}
+.hero p{color:#e6ecff;margin:0 0 24px;font-size:1.02rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:5px 12px;border-radius:999px;font-size:.85rem;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;}
+.btn-primary{background:#ffd8c9;color:#8a2a12;}
+.btn-primary:hover{background:#ffe7de;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 20px rgba(0,0,0,.18);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:22px;}
+.hero-card h2{font-size:1rem;margin:0 0 14px;color:#ffe7de;letter-spacing:1px;}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#e6ecff;}
+.hero-card li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.22);}
+.hero-card li:last-child{border-bottom:none;}
+.hero-card b{font-weight:600;}
+
+/* sections */
+section{padding:64px 0;}
+.sec-head{max-width:760px;margin-bottom:34px;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.75rem);margin:0 0 12px;color:var(--brand-deep);}
+.sec-head p{margin:0;color:var(--ink-2);}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:10px;}
+
+.grid{display:grid;gap:22px;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column;}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(31,63,150,.14);}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin:0 0 8px;font-size:1.06rem;color:var(--ink);}
+.card-body p{margin:0 0 14px;color:var(--ink-2);font-size:.93rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.82rem;color:#6b7690;}
+.tag{background:var(--brand-soft);color:var(--brand-deep);padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:600;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:8px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;transition:all .18s ease;}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap;}
+.search-row input{flex:1 1 260px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;font-size:.95rem;color:var(--ink);background:#fff;}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* features */
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);}
+.feature .num{font-size:1.6rem;font-weight:800;color:var(--brand);line-height:1;}
+.feature h3{font-size:1rem;margin:12px 0 8px;}
+.feature p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* timeline */
+.timeline{position:relative;margin-left:12px;padding-left:26px;border-left:2px solid var(--brand-soft);}
+.timeline-item{position:relative;margin-bottom:28px;}
+.timeline-item::before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.timeline-item h3{margin:6px 0 8px;font-size:1.02rem;}
+.timeline-item p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .ico{color:var(--brand);font-weight:800;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 20px;}
+.faq-a p{margin:0 0 18px;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* author / cta */
+.band{background:linear-gradient(120deg,#1f3f96,#3a6ad6);color:#fff;border-radius:20px;padding:44px 36px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;}
+.band h2{color:#fff;margin:0 0 12px;font-size:clamp(1.25rem,2.2vw,1.6rem);}
+.band p{color:#e6ecff;margin:0 0 18px;font-size:.97rem;}
+.band .btn-primary{background:#ffd8c9;color:#8a2a12;}
+
+/* footer */
+footer{background:#141c2e;color:#b9c3d6;padding:48px 0 26px;margin-top:20px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 12px;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:8px;font-size:.9rem;}
+footer a{color:#b9c3d6;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid #2a3550;margin-top:32px;padding-top:18px;font-size:.84rem;text-align:center;color:#8794ad;}
+
+/* toast + back to top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1b2233;color:#fff;padding:11px 20px;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+#toTop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 18px rgba(31,63,150,.3);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:180;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* article detail modal */
+.modal-mask{position:fixed;inset:0;background:rgba(16,22,36,.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:300;}
+.modal-mask.show{display:flex;}
+.modal{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:26px;position:relative;max-height:82vh;overflow:auto;}
+.modal h3{margin:0 0 12px;color:var(--brand-deep);}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal .close{position:absolute;right:14px;top:10px;background:none;border:none;font-size:1.4rem;cursor:pointer;color:#6b7690;}
+.like-btn,.fav-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:7px 14px;border-radius:999px;cursor:pointer;font-size:.84rem;transition:all .18s ease;}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.on{background:#fdece7;border-color:var(--accent);color:#b13f22;}
+.fav-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block;}
+  .nav-links{display:none;width:100%;flex-direction:column;padding:10px 0 4px;border-top:1px solid var(--line);margin-top:8px;}
+  .nav-links.open{display:flex;}
+  .nav-bar{flex-wrap:wrap;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .feature-list{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:46px 0;}
+  .hero{padding:46px 0 52px;}
+  .band{padding:30px 22px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo">911吃瓜<span>al</span>短剧魔改av</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">栏目概述</a></li>
+      <li><a href="#topics">内容观察</a></li>
+      <li><a href="#data">数据速览</a></li>
+      <li><a href="#timeline">行业动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">关于我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">911吃瓜al短剧魔改av：网络短剧内容观察与理性解读</h1>
+        <p>围绕短剧创作生态、内容改编边界与平台合规要点，梳理观众关切的真实议题。我们坚持信息核实、来源可溯，用有据可查的观察替代情绪化转述。</p>
+        <div class="hero-tags">
+          <span>内容合规</span>
+          <span>创作生态</span>
+          <span>观众反馈</span>
+          <span>平台治理</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看观察清单</a>
+          <a class="btn btn-ghost" href="#faq">了解常见问题</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本期观察速览">
+        <h2>本期观察速览</h2>
+        <ul>
+          <li><span>短剧备案规范类讨论</span><b>持续上升</b></li>
+          <li><span>改编授权相关问询</span><b>关注度高</b></li>
+          <li><span>观众投诉处理时效</span><b>明显改善</b></li>
+          <li><span>青少年模式覆盖</span><b>稳步推进</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">栏目概述</span>
+        <h2 id="intro-title">我们如何讨论短剧内容与改编话题</h2>
+        <p>911吃瓜al短剧魔改av栏目定位为内容观察型信息页，不提供片源、不推荐具体作品，而是从行业规范、创作伦理与观众体验三个维度，把散落在社交平台上的零散讨论整理成可读、可查、可核对的结构化内容。很多读者在搜索相关内容时，常被夸张标题误导，我们希望用冷静的叙述方式，还原一个更接近真实的内容生态。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">立场</span>
+            <h3>不传播未核实内容</h3>
+            <p>涉及短剧改编、二次创作的讨论，我们优先核对公开规范文本与平台公告，对无法确认来源的说法保持克制，避免以讹传讹。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">方法</span>
+            <h3>以规范为讨论起点</h3>
+            <p>短剧的备案、上线、推广都有对应要求。围绕这些公开要求展开讨论，比单纯复述网络热词更有参考价值，也更容易被普通观众理解。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">边界</span>
+            <h3>明确不涉及的内容</h3>
+            <p>本栏目不提供任何资源链接、不提供下载指引、不描述具体情节细节，只讨论内容生态中的普遍现象与改进方向。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">内容观察</span>
+        <h2 id="topics-title">短剧内容观察清单</h2>
+        <p>以下条目按主题归类，可点击标签筛选，也可在搜索框输入关键词快速定位。每一条观察都围绕短剧创作与传播过程中的常见问题展开，帮助读者建立基本判断框架。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="topicSearch" placeholder="输入关键词筛选，例如：授权、备案、青少年" aria-label="搜索观察条目">
+        <button class="chip" id="resetSearch" type="button">重置筛选</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="全部" type="button">全部</button>
+        <button class="chip" data-tag="合规" type="button">合规</button>
+        <button class="chip" data-tag="创作" type="button">创作</button>
+        <button class="chip" data-tag="版权" type="button">版权</button>
+        <button class="chip" data-tag="观众" type="button">观众</button>
+      </div>
+      <div class="grid g3" id="topicGrid">
+        <article class="card" data-tag="合规" data-key="备案 上线 审核 短剧">
+          <div class="card-body">
+            <span class="tag">合规</span>
+            <h3>备案与上线流程的基本认知</h3>
+            <p>短剧上线前通常需要完成相应备案与内容自审流程。观众看到的“突然下架”，往往与流程补正或内容调整有关，而非单一原因所致。</p>
+            <div class="card-meta"><span>阅读约 3 分钟</span><button class="like-btn" type="button">有用 <b>18</b></button><button class="fav-btn" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="创作" data-key="改编 二次创作 剧本 短剧">
+          <div class="card-body">
+            <span class="tag">创作</span>
+            <h3>改编创作的边界从何而来</h3>
+            <p>改编并不等于随意改写。是否获得授权、是否保留原作核心表达、是否标注来源，是判断改编是否稳妥的三个基本维度。</p>
+            <div class="card-meta"><span>阅读约 4 分钟</span><button class="like-btn" type="button">有用 <b>26</b></button><button class="fav-btn" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="版权" data-key="授权 版权 素材 短剧">
+          <div class="card-body">
+            <span class="tag">版权</span>
+            <h3>素材授权链条为何容易被忽视</h3>
+            <p>音乐、画面、字幕字体都可能涉及单独授权。短剧制作周期短，素材来源复杂，授权链条不完整是常见风险点。</p>
+            <div class="card-meta"><span>阅读约 3 分钟</span><button class="like-btn" type="button">有用 <b>15</b></button><button class="fav-btn" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="观众" data-key="反馈 投诉 观众 短剧">
+          <div class="card-body">
+            <span class="tag">观众</span>
+            <h3>观众反馈渠道与处理时效</h3>
+            <p>平台一般设有内容举报入口。提交时说明具体问题类型与时间点，比笼统描述更容易被受理，也能提高处理效率。</p>
+            <div class="card-meta"><span>阅读约 3 分钟</span><button class="like-btn" type="button">有用 <b>21</b></button><button class="fav-btn" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="合规" data-key="青少年 模式 时长 短剧">
+          <div class="card-body">
+            <span class="tag">合规</span>
+            <h3>青少年模式的实际作用范围</h3>
+            <p>青少年模式通常限制使用时长与内容推荐范围。家长端的绑定与设置步骤，是发挥作用的必要前提，容易被忽略。</p>
+            <div class="card-meta"><span>阅读约 3 分钟</span><button class="like-btn" type="button">有用 <b>12</b></button><button class="fav-btn" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="创作" data-key="剧本 节奏 短剧 叙事">
+          <div class="card-body">
+            <span class="tag">创作</span>
+            <h3>短剧叙事节奏与内容质量</h3>
+            <p>节奏快不等于表达完整。把关键信息压缩在开头几十秒，容易造成人物动机缺失，这也是观众评价分化的重要原因。</p>
+            <div class="card-meta"><span>阅读约 4 分钟</span><button class="like-btn" type="button">有用 <b>33</b></button><button class="fav-btn" type="button">收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的观察条目，请尝试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="data" aria-labelledby="data-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">数据速览</span>
+        <h2 id="data-title">四个值得关注的观察方向</h2>
+        <p>以下数字为栏目编辑部基于公开讨论整理的观察性指标，用于说明关注度分布，不作为权威统计口径引用。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>授权意识提升</h3>
+          <p>越来越多制作方在项目启动阶段主动梳理素材授权清单，减少后期返工与争议。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>反馈路径清晰</h3>
+          <p>平台举报入口的位置更醒目，分类更细，观众提交有效信息的比例有所提高。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>标签更趋规范</h3>
+          <p>内容分级与提示标签逐步细化，帮助观众在观看前建立基本预期。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>理性讨论增多</h3>
+          <p>围绕内容改编的讨论，正从情绪化表达转向对规则与流程的具体问询。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">行业动态</span>
+        <h2 id="timeline-title">近阶段内容生态脉络</h2>
+        <p>以时间线方式梳理与短剧内容治理相关的公开动态，便于读者理解讨论热度的来源与变化。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-11-18">2026 年 11 月</time>
+          <h3>短剧备案信息公示更趋完整</h3>
+          <p>多地公示信息补充了项目基本信息字段，方便观众与从业者核对，也降低了不实信息的传播空间。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-29">2026 年 10 月</time>
+          <h3>平台细化内容举报分类</h3>
+          <p>举报入口新增更细的问题类型选项，观众可以更准确地描述所遇情况，处理反馈也更具针对性。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-09-15">2026 年 9 月</time>
+          <h3>改编授权讨论进入公共视野</h3>
+          <p>围绕二次创作的授权问题，行业内外展开多轮讨论，核心共识集中在“来源可查、授权可证”。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-08-06">2026 年 8 月</time>
+          <h3>青少年模式设置指引更新</h3>
+          <p>家长端绑定流程进一步简化，使用说明更直观，降低了设置门槛。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">读者最常问的五个问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页面底部联系方式提交，我们会定期汇总答复。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短剧改编需要满足哪些基本条件？<span class="ico">+</span></button>
+          <div class="faq-a"><p>通常需要确认原作权利状态、取得必要授权、保留来源标注，并确保改编内容不歪曲原作核心表达。具体条件以权利方约定与平台规则为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到内容问题应该怎么反馈？<span class="ico">+</span></button>
+          <div class="faq-a"><p>优先使用平台内置举报入口，选择对应问题类型，并补充时间点与具体描述。信息越具体，越有助于快速定位与处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的短剧会突然下架？<span class="ico">+</span></button>
+          <div class="faq-a"><p>常见原因包括流程补正、内容调整、版权状态变化等。单一原因往往不足以解释，建议以平台公告为准，避免根据传闻下结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青少年模式能起到多大作用？<span class="ico">+</span></button>
+          <div class="faq-a"><p>它主要限制时长与推荐范围，需要家长完成绑定设置才能生效。配合家庭沟通与使用约定，效果会更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本栏目是否提供片源或下载？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不提供。本栏目仅做内容观察与规则解读，不涉及任何资源分发，也不对具体作品作观看推荐。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="contact-title">与我们一起，把讨论拉回事实</h2>
+          <p>如果你发现页面内容存在事实错误、表述歧义，或希望补充公开信息线索，欢迎通过下方方式联系编辑部。我们会在核实后更新页面，并在更新记录中注明调整时间。</p>
+          <a class="btn btn-primary" href="mailto:contact@example.com">发送邮件反馈</a>
+        </div>
+        <div>
+          <p style="font-size:.92rem;">内容更新：2026 年 12 月 3 日<br>编辑部：内容观察组<br>响应周期：工作日 3 个工作日内</p>
+          <button class="chip" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>911吃瓜al短剧魔改av</h3>
+        <p style="font-size:.9rem;margin:0 0 12px;">内容观察型信息页面，聚焦网络短剧创作生态、版权授权与平台规范，倡导理性讨论与来源核实。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">栏目概述</a></li>
+          <li><a href="#topics">内容观察</a></li>
+          <li><a href="#data">数据速览</a></li>
+          <li><a href="#timeline">行业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关说明</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">反馈渠道</a></li>
+          <li><a href="#intro">内容边界</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 911吃瓜al短剧魔改av 内容观察栏目 · 保留所有权利 · 本页不提供任何资源下载</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"911吃瓜al短剧魔改av 内容观察",
+  "url":"https://example.com/",
+  "description":"聚焦网络短剧内容观察与行业动态，梳理短剧创作生态、平台规范、观众反馈与内容合规要点。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var input = document.getElementById('topicSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === '全部' || card.getAttribute('data-tag') === activeTag;
+      var key = (card.getAttribute('data-key') || '') + card.textContent.toLowerCase();
+      var kwOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('resetSearch').addEventListener('click', function(){
+    input.value = '';
+    activeTag = '全部';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-tag') === '全部'); });
+    applyFilter();
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(btn.classList.toggle('on')){
+        b.textContent = n + 1;
+        showToast('已标记为有用');
+      } else {
+        b.textContent = Math.max(0, n - 1);
+        showToast('已取消标记');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var icon = item.querySelector('.ico');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      icon.textContent = open ? '−' : '+';
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 弹窗通用
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mText = document.getElementById('modalText');
+  function openModal(title, text){
+    mTitle.textContent = title;
+    mText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+})();
+</script>
+</body>
+</html>
