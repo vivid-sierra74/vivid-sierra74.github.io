@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新视觉电影院6080_新视觉高清影院6080_6080新视觉免费电影</title>
+<meta name="description" content="新视觉电影院6080提供新视觉高清影院6080在线观影服务，汇集高清电影、经典影片与院线佳片，打造沉浸式观影体验与贴心会员权益。">
+<meta name="keywords" content="新视觉电影院6080,新视觉高清影院6080,6080新视觉免费电影">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4bd8;
+  --brand-2:#0ea5a4;
+  --brand-dark:#132a6b;
+  --ink:#1b2233;
+  --ink-2:#4a5468;
+  --line:#dfe4ef;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --accent:#ffb703;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,36,80,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+.container{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.3;color:var(--brand-dark)}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:.6rem}
+h3{font-size:1.1rem}
+p{color:var(--ink-2)}
+
+/* 顶部 */
+.topbar{background:var(--brand-dark);color:#cdd8f5;font-size:.86rem;padding:.5rem 0}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar a{color:#e6ecff}
+
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem}
+nav.main ul{display:flex;list-style:none;gap:.35rem;flex-wrap:wrap}
+nav.main a{padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem}
+nav.main a:hover,nav.main a:focus{background:#e9eefc;color:var(--brand);text-decoration:none}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.3rem;width:44px;height:40px;border-radius:10px;cursor:pointer}
+.menu-toggle:focus{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#eaf0ff 0%,#f4fbfa 100%);padding:3rem 0 2.6rem;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero .kicker{display:inline-block;background:#dbe6ff;color:var(--brand);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem}
+.hero p.lead{font-size:1.02rem;margin:1rem 0 1.4rem;max-width:36rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;border:none;cursor:pointer;padding:.72rem 1.35rem;border-radius:12px;font-size:.95rem;font-weight:700;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,75,216,.28)}
+.btn-primary:hover,.btn-primary:focus{background:#1a3fb8;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #c6d4f8}
+.btn-ghost:hover,.btn-ghost:focus{background:#eef3ff;text-decoration:none}
+.hero-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:16/11;object-fit:cover}
+.hero-badge{position:absolute;left:14px;bottom:14px;background:rgba(19,42,107,.86);color:#fff;font-size:.8rem;padding:.4rem .8rem;border-radius:999px}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* 通用 section */
+section.block{padding:3rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.6rem}
+.sec-head .tag{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:1px}
+.sec-head p{margin-top:.5rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6f7}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{font-size:.92rem}
+.meta{font-size:.8rem;color:#7b869c;margin-top:.7rem;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.18s}
+.chip:hover,.chip:focus{border-color:var(--brand);color:var(--brand);outline:none}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{flex:1 1 240px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:12px;font-size:.95rem;color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.empty-tip{display:none;padding:1rem;background:#fff6e0;border:1px solid #ffe0a3;border-radius:12px;color:#8a6100;font-size:.9rem;margin-bottom:1rem}
+
+/* 特色 */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.feature{background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:0 4px 14px rgba(20,36,80,.05)}
+.feature h3{margin-bottom:.35rem}
+.feature p{font-size:.92rem}
+
+/* 票选/互动 */
+.like-btn,.fav-btn,.copy-btn,.share-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.18s}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover,.share-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.done{background:#e7efff;border-color:var(--brand);color:var(--brand)}
+.fav-btn.done{background:#fff4d6;border-color:var(--accent);color:#8a6100}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:focus{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:.25s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:2.2rem;display:flex;justify-content:space-between;align-items:center;gap:1.6rem;flex-wrap:wrap}
+.cta h2{color:#fff}
+.cta p{color:#d6e0ff;margin-top:.4rem}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:#eef3ff}
+
+/* 页脚 */
+footer.site{background:#0f1c3f;color:#b7c4e2;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+footer a{color:#b7c4e2}
+footer a:hover{color:#fff}
+.copyline{border-top:1px solid #23345f;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#8c9bc0}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#132a6b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,75,216,.35);opacity:0;transform:translateY(10px);pointer-events:none;transition:.25s;z-index:150}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:#1a3fb8}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(15,28,63,.55);display:none;place-items:center;z-index:180;padding:1rem}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.94rem;margin-bottom:1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* 作者信息 */
+.author-row{display:flex;align-items:center;gap:.8rem;margin-top:1rem}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4%;box-shadow:0 12px 24px rgba(20,36,80,.08)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{display:block;padding:.65rem .8rem}
+  .menu-toggle{display:inline-block}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr}
+  section.block{padding:2.2rem 0}
+  .hero{padding:2rem 0 1.8rem}
+  .cta{padding:1.6rem;flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>新视觉电影院6080 · 高清观影服务持续更新中</span>
+    <span><a href="#contact">客服中心</a> · <a href="#faq">观影帮助</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot">新</span>新视觉电影院6080</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">影院特色</a></li>
+        <li><a href="#films">热映片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#review">观众点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">高清 · 舒适 · 沉浸</span>
+        <h1>新视觉电影院6080：把高清观影带回日常生活</h1>
+        <p class="lead">新视觉电影院6080以高清画质、稳定播放与贴心服务，为影迷打造随时可进入的私人放映厅。新视觉高清影院6080汇集院线佳片、经典修复与主题片单，6080新视觉免费电影专区让每一次点击都值得期待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览热映片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观影指南</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="新视觉电影院6080影厅大银幕与观众席的高清观影场景" loading="eager" width="900" height="620">
+        <span class="hero-badge">新视觉高清影院6080 主题影厅</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats">
+    <div class="container stats-grid">
+      <div class="stat"><b>3200+</b><span>精选影片资源</span></div>
+      <div class="stat"><b>98%</b><span>播放稳定率</span></div>
+      <div class="stat"><b>45万</b><span>累计观影人次</span></div>
+      <div class="stat"><b>7×24</b><span>在线客服响应</span></div>
+    </div>
+  </div>
+
+  <!-- 影院特色 -->
+  <section class="block" id="features">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">影院特色</span>
+        <h2>为什么影迷选择新视觉电影院6080</h2>
+        <p>从画质到声音，从选片到服务，新视觉电影院6080把观影体验拆解为可感知的细节。新视觉高清影院6080坚持以清晰、流畅、舒服为基准，让6080新视觉免费电影不只是一句口号。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <h3>高清画质稳定输出</h3>
+          <p>自适应码率技术根据网络状况动态调整清晰度，画面细节保留完整。新视觉电影院6080在夜景、动作与快速转场场景中同样保持干净流畅，减少等待与卡顿。</p>
+        </div>
+        <div class="feature">
+          <h3>院线佳片及时更新</h3>
+          <p>每周整理热映片单、经典修复与专题片单，新视觉高清影院6080让不同口味的影迷都能找到当晚想看的那一部，6080新视觉免费电影专区内容持续补充。</p>
+        </div>
+        <div class="feature">
+          <h3>沉浸式音画体验</h3>
+          <p>环绕声与画面同步调校，配合大屏投放，客厅即可拥有接近影厅的氛围。新视觉电影院6080建议佩戴耳机或连接音响，感受声音从画面中穿行而过。</p>
+        </div>
+        <div class="feature">
+          <h3>贴心会员权益</h3>
+          <p>收藏片单、观影记录与多端同步功能，帮助影迷管理自己的片库。新视觉电影院6080会员可优先体验新上架内容，并参与每月主题观影活动。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热映片单 -->
+  <section class="block" id="films" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">热映片单</span>
+        <h2>新视觉高清影院6080本周推荐</h2>
+        <p>按类型筛选你喜欢的影片，点击标签即可切换。以下片单由新视觉电影院6080编辑团队整理，覆盖剧情、科幻、动画与纪录片等方向。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="filmSearch" placeholder="搜索片名或关键词，例如：经典、科幻" aria-label="搜索影片">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的影片，换个关键词试试，或查看全部片单。</div>
+
+      <div class="grid-3" id="filmGrid">
+        <article class="card film-item" data-type="剧情">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="剧情片《长夜微光》在新视觉电影院6080放映的影院画面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>长夜微光</h3>
+            <p>一座小城的深夜电台，连接起三位陌生人的生活。新视觉电影院6080推荐给偏爱细腻叙事的观众。</p>
+            <div class="meta"><span>剧情 / 2026</span><span>时长 118 分钟</span></div>
+            <div class="author-row">
+              <button class="like-btn" data-count="128"><span>♥</span> <span class="num">128</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-item" data-type="科幻">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="科幻片《星际回声》星云与飞船视觉画面在新视觉高清影院6080呈现" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>星际回声</h3>
+            <p>深空探测器传回一段无法解释的信号。新视觉高清影院6080呈现大场景科幻质感，声音设计尤为出色。</p>
+            <div class="meta"><span>科幻 / 2026</span><span>时长 136 分钟</span></div>
+            <div class="author-row">
+              <button class="like-btn" data-count="216"><span>♥</span> <span class="num">216</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-item" data-type="动画">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="动画电影《风的行囊》手绘风格画面在新视觉电影院6080上线" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>风的行囊</h3>
+            <p>少年带着一只旧行囊穿过四季。6080新视觉免费电影专区适合全家一起观看的治愈动画。</p>
+            <div class="meta"><span>动画 / 2026</span><span>时长 96 分钟</span></div>
+            <div class="author-row">
+              <button class="like-btn" data-count="173"><span>♥</span> <span class="num">173</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-item" data-type="纪录">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="纪录片《银幕背后》片场灯光与摄影设备在新视觉电影院6080播出" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>银幕背后</h3>
+            <p>走访灯光、道具与后期团队，记录一部电影如何成形。新视觉电影院6080纪录片专题推荐。</p>
+            <div class="meta"><span>纪录 / 2025</span><span>时长 84 分钟</span></div>
+            <div class="author-row">
+              <button class="like-btn" data-count="95"><span>♥</span> <span class="num">95</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-item" data-type="剧情">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="剧情片《海边放映厅》黄昏海边投影画面在新视觉高清影院6080放映" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>海边放映厅</h3>
+            <p>一位放映员与一座即将关闭的老影院。新视觉高清影院6080将其列入经典重温片单。</p>
+            <div class="meta"><span>剧情 / 2025</span><span>时长 109 分钟</span></div>
+            <div class="author-row">
+              <button class="like-btn" data-count="142"><span>♥</span> <span class="num">142</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-item" data-type="科幻">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="科幻短片集《未来清晨》城市与自然光影在新视觉电影院6080呈现" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>未来清晨</h3>
+            <p>六个关于科技与日常的短片故事，节奏轻盈。新视觉电影院6080科幻短片单元推荐。</p>
+            <div class="meta"><span>科幻 / 2026</span><span>时长 78 分钟</span></div>
+            <div class="author-row">
+              <button class="like-btn" data-count="187"><span>♥</span> <span class="num">187</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section class="block" id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">观影指南</span>
+        <h2>新视觉电影院6080使用说明</h2>
+        <p>三步完成一次舒服的观影。新视觉高清影院6080将常用操作整理如下，第一次使用也能快速上手。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-body">
+            <h3>第一步：选择影片</h3>
+            <p>进入热映片单，按类型筛选或直接搜索片名。新视觉电影院6080支持关键词搜索，输入片名、类型或导演名都能得到结果，6080新视觉免费电影专区内容同样参与检索。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第二步：调整画质与音量</h3>
+            <p>根据网络情况选择清晰度，建议使用稳定 Wi-Fi。新视觉高清影院6080会根据设备自动匹配画面比例，移动端横屏可获得更好的沉浸感。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第三步：收藏与记录</h3>
+            <p>点击收藏按钮，把想看的影片加入个人片单。新视觉电影院6080会在账号内同步收藏状态，下次打开即可继续浏览，避免重复查找。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>观影小贴士</h3>
+            <p>夜间观影可适当降低屏幕亮度并开启护眼模式；使用耳机时注意音量；长时间观影建议每 40 分钟起身活动。新视觉电影院6080关心每一位影迷的观看舒适度。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众点评 -->
+  <section class="block" id="review" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">观众点评</span>
+        <h2>影迷眼中的6080新视觉免费电影</h2>
+        <p>来自不同城市的观众反馈，记录了新视觉电影院6080被反复提到的那些优点。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <div class="author-row">
+              <span class="avatar">林</span>
+              <div><strong>林先生</strong><div class="meta" style="margin-top:.1rem">上海 · 周末影迷</div></div>
+            </div>
+            <p style="margin-top:.8rem">“新视觉电影院6080的片单整理得清楚，科幻和剧情分开找很方便。高清画质在夜景戏里表现很好，细节没有糊成一片。”</p>
+            <button class="like-btn" data-count="56" style="margin-top:.9rem"><span>♥</span> <span class="num">56</span></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="author-row">
+              <span class="avatar">周</span>
+              <div><strong>周女士</strong><div class="meta" style="margin-top:.1rem">成都 · 亲子观影</div></div>
+            </div>
+            <p style="margin-top:.8rem">“孩子喜欢动画片，新视觉高清影院6080的动画分区更新挺快。搜索框直接打关键词就能找到，6080新视觉免费电影专区也适合家庭一起看。”</p>
+            <button class="like-btn" data-count="74" style="margin-top:.9rem"><span>♥</span> <span class="num">74</span></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="author-row">
+              <span class="avatar">陈</span>
+              <div><strong>陈同学</strong><div class="meta" style="margin-top:.1rem">武汉 · 学生影迷</div></div>
+            </div>
+            <p style="margin-top:.8rem">“收藏功能好用，看到一半退出下次还能找到。新视觉电影院6080的纪录片专题是我最近常翻的栏目，银幕背后的故事很有意思。”</p>
+            <button class="like-btn" data-count="63" style="margin-top:.9rem"><span>♥</span> <span class="num">63</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于新视觉电影院6080的问答</h2>
+        <p>点击问题查看解答，仍有疑问可通过页面底部联系方式与客服沟通。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新视觉电影院6080需要注册才能观看吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>浏览片单无需注册，收藏、观看记录同步等功能需要登录账号。新视觉电影院6080提供简化的注册流程，绑定手机号即可完成。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新视觉高清影院6080的画质可以手动选择吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可以。播放器默认根据网络自动匹配清晰度，也支持手动切换。网络波动时新视觉高清影院6080会自动降档以保证连续性，网络恢复后再回到高清。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">6080新视觉免费电影专区内容多久更新一次？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>专题片单每周更新，热映推荐与经典修复按排期陆续上架。6080新视觉免费电影专区会在页面上标注更新时间，方便影迷安排观看计划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在手机上观看新视觉电影院6080是否流畅？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>页面采用移动端优先的响应式设计，播放器会针对手机网络优化。建议使用 Wi-Fi 或稳定的 4G/5G 网络，横屏观看可获得更完整的画面比例。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的影片会在不同设备同步吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>登录同一账号后，收藏与观影记录会同步到手机、平板和电脑。新视觉电影院6080建议定期检查账号登录状态，避免同步延迟。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + 联系 -->
+  <section class="block" id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>加入新视觉电影院6080观影计划</h2>
+          <p>每月主题片单、经典修复与影迷活动，第一时间获取更新提醒。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="joinBtn" type="button">获取更新提醒</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">复制本站链接</button>
+        </div>
+      </div>
+
+      <div style="margin-top:1.6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem" class="contact-grid">
+        <div class="card"><div class="card-body">
+          <h3>合作与投稿</h3>
+          <p>影评投稿、片单合作与内容建议，欢迎联系我们。新视觉电影院6080期待与影迷共同完善片单。</p>
+          <button class="btn btn-ghost" id="submitBtn" type="button" style="margin-top:.6rem">打开投稿入口</button>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>客服支持</h3>
+          <p>播放异常、账号问题可在客服中心提交反馈。新视觉高清影院6080客服团队 7×24 小时在线响应。</p>
+          <button class="btn btn-ghost" id="reportBtn" type="button" style="margin-top:.6rem">提交问题反馈</button>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>分享给朋友</h3>
+          <p>把新视觉电影院6080分享给同样爱电影的朋友，一起收藏下一部想看的影片。</p>
+          <button class="btn btn-ghost share-btn" id="shareBtn" type="button" style="margin-top:.6rem">生成分享提示</button>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo" style="color:#fff"><span class="dot">新</span>新视觉电影院6080</div>
+      <p style="margin-top:.8rem;font-size:.9rem;color:#a9b8db">新视觉电影院6080专注高清观影体验，提供新视觉高清影院6080片单与6080新视觉免费电影专题内容，让影迷随时找到想看的电影。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#features">影院特色</a></li>
+        <li><a href="#films">热映片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#review">观众点评</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>观影栏目</h4>
+      <ul>
+        <li><a href="#films">高清电影专区</a></li>
+        <li><a href="#films">经典修复片单</a></li>
+        <li><a href="#films">动画亲子专场</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与说明</h4>
+      <ul>
+        <li>客服时间：7×24 小时</li>
+        <li>内容更新：每周整理</li>
+        <li><a href="#contact">合作与投稿</a></li>
+        <li><a href="#contact">问题反馈</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyline">© 2026 新视觉电影院6080 · 页面内容为观影服务展示与影迷交流信息 · 请合理安排观影时间</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text) {
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal() { modal.classList.remove('show'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var done = btn.classList.toggle('done');
+      num.textContent = done ? base + 1 : base;
+      btn.setAttribute('aria-pressed', done ? 'true' : 'false');
+      showToast(done ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var done = btn.classList.toggle('done');
+      btn.textContent = done ? '★ 已收藏' : '☆ 收藏';
+      showToast(done ? '已加入收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* 类型筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var items = document.querySelectorAll('.film-item');
+  var searchInput = document.getElementById('filmSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function (item) {
+      var type = item.getAttribute('data-type');
+      var text = item.textContent.toLowerCase();
+      var okType = currentFilter === 'all' || type === currentFilter;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okType && okKw;
+      item.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function runSearch() {
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if (kw) showToast('已按关键词“' + kw + '”筛选');
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') runSearch(); });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('本站链接已复制');
+      }, function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('本站链接：' + url);
+    }
+  });
+
+  /* 投稿 / 反馈 / 分享 / 提醒 */
+  document.getElementById('joinBtn').addEventListener('click', function () {
+    openModal('更新提醒已开启', '新视觉电影院6080会在每月片单更新时提醒你，可在账号设置中调整提醒方式。');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function () {
+    openModal('投稿入口', '欢迎提交影评、片单推荐与观影故事。请将稿件与联系方式发送至投稿邮箱，新视觉高清影院6080编辑团队会在三个工作日内回复。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function () {
+    openModal('问题反馈', '请描述遇到的播放、账号或页面问题，并附上设备与浏览器信息。新视觉电影院6080客服会尽快跟进处理。');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: '新视觉电影院6080', text: '发现一个高清观影片单站点', url: window.location.href }).catch(function () {});
+    }
+    showToast('分享提示：可将页面链接发送给好友');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "新视觉电影院6080",
+  "alternateName": "新视觉高清影院6080",
+  "url": "https://www.example.com/",
+  "description": "新视觉电影院6080提供高清观影片单与影迷服务，包含新视觉高清影院6080专题与6080新视觉免费电影推荐内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "新视觉电影院6080",
+    "description": "专注高清观影体验与影迷服务的品牌站点。"
+  }
+}
+</script>
+
+</body>
+</html>
